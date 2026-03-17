@@ -29,6 +29,7 @@ Enter 9 rows of numbers, each with 9 digits separated by spaces. Use `0` for emp
 - Python 3.x
 
 ## Example Input and Output:
+- present in example.png please refer.
 
 
    ```markdown
