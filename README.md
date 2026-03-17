@@ -32,8 +32,3 @@ Enter 9 rows of numbers, each with 9 digits separated by spaces. Use `0` for emp
 - present in example.png please refer.
 
 
-   ```markdown
-   ![Solver Output](output.png)
-   ```
-
-
