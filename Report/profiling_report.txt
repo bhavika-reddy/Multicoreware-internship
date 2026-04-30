@@ -1,0 +1,15 @@
+=== QNN CIFAR10 Performance Report ===
+
+Layer/Component Timing Analysis
+================================
+
+Component         | Count | Avg Time(ms) | Total Time(ms) | Cycles | Avg Memory(B)
+---|---|---|---|---|---
+Preprocess | 1000 | 3.98156 | 3981.56 | 3.98156e+09 | 0
+Inference | 1000 | 0.539412 | 539.412 | 5.39412e+08 | 0
+Postprocess | 1000 | 4.29327 | 4293.27 | 4.29327e+09 | 0
+
+=== Summary ===
+Total Time: 8814.25 ms
+Total Cycles: 8.81425e+09
+Metric Count: 3

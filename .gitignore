@@ -1,0 +1,22 @@
+﻿# Build output
+build/
+*.exe
+*.obj
+*.pdb
+
+# VS files
+.vscode/
+*.user
+
+# Exclude .so and .serialized but NOT .dll and .bin
+*.so
+*.serialized
+
+# Data files - regenerate with scripts
+data/images/
+data/output/
+calibration/*.raw
+
+# Python
+__pycache__/
+*.pyc
